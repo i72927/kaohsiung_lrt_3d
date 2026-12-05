@@ -1,0 +1,7667 @@
+{
+  "route_name": "高雄輕軌港灣精華四站 (C11–C14)",
+  "total_length_m": 1960.0,
+  "stations": [
+    {
+      "code": "C11",
+      "name": "真愛碼頭",
+      "name_zh": "真愛碼頭",
+      "stop_s": 0.0,
+      "target_time_sec": 0.0,
+      "landmark": "愛河灣與高雄流行音樂中心"
+    },
+    {
+      "code": "C12",
+      "name": "駁二大義",
+      "name_zh": "駁二大義",
+      "stop_s": 680.0,
+      "target_time_sec": 88.0,
+      "landmark": "大港橋、大義紅磚倉庫、貨櫃咖啡與露天市集"
+    },
+    {
+      "code": "C13",
+      "name": "駁二蓬萊",
+      "name_zh": "駁二蓬萊",
+      "stop_s": 1320.0,
+      "target_time_sec": 178.0,
+      "landmark": "駁二巨型機器人、蓬萊倉庫與鹽埕街廓"
+    },
+    {
+      "code": "C14",
+      "name": "哈瑪星",
+      "name_zh": "哈瑪星",
+      "stop_s": 1920.0,
+      "target_time_sec": 262.0,
+      "landmark": "哈瑪星鐵道文化園區 CT259 蒸汽火車頭與舊打狗驛"
+    }
+  ],
+  "speed_limits": [
+    {
+      "start_s": 0.0,
+      "end_s": 280.0,
+      "limit_kmh": 50.0,
+      "label": "臨港海邊路段"
+    },
+    {
+      "start_s": 280.0,
+      "end_s": 760.0,
+      "limit_kmh": 40.0,
+      "label": "大義街路口防禦速限"
+    },
+    {
+      "start_s": 760.0,
+      "end_s": 1380.0,
+      "limit_kmh": 35.0,
+      "label": "駁二行人綠帶慢行區"
+    },
+    {
+      "start_s": 1380.0,
+      "end_s": 1720.0,
+      "limit_kmh": 40.0,
+      "label": "哈瑪星鐵道草坪彎道"
+    },
+    {
+      "start_s": 1720.0,
+      "end_s": 2050.0,
+      "limit_kmh": 30.0,
+      "label": "C14 終點進站減速"
+    }
+  ],
+  "curves": [
+    {
+      "start_s": 0.0,
+      "end_s": 260.0,
+      "curvature": -0.08
+    },
+    {
+      "start_s": 260.0,
+      "end_s": 720.0,
+      "curvature": 0.14
+    },
+    {
+      "start_s": 720.0,
+      "end_s": 1060.0,
+      "curvature": -0.22
+    },
+    {
+      "start_s": 1060.0,
+      "end_s": 1460.0,
+      "curvature": 0.18
+    },
+    {
+      "start_s": 1460.0,
+      "end_s": 2000.0,
+      "curvature": -0.2
+    }
+  ],
+  "grades": [
+    {
+      "start_s": 60.0,
+      "end_s": 250.0,
+      "grade": -0.015
+    }
+  ],
+  "crossings": [
+    {
+      "s": 410.0,
+      "name": "公園二路平交口"
+    },
+    {
+      "s": 620.0,
+      "name": "大義街平交口"
+    },
+    {
+      "s": 1020.0,
+      "name": "大勇路行人穿越口"
+    },
+    {
+      "s": 1255.0,
+      "name": "七賢三路平交口"
+    },
+    {
+      "s": 1680.0,
+      "name": "臨海新路平交口"
+    }
+  ],
+  "landmarks": [
+    {
+      "s": 95.0,
+      "side": -1,
+      "offset_x": 31.0,
+      "height_m": 8.6,
+      "type": "harbor_ship",
+      "flip_x": false
+    },
+    {
+      "s": 130.0,
+      "side": -1,
+      "offset_x": 25.0,
+      "height_m": 6.4,
+      "type": "harbor_yacht",
+      "flip_x": false
+    },
+    {
+      "s": 175.0,
+      "side": -1,
+      "offset_x": 44.0,
+      "height_m": 31.0,
+      "type": "music_center",
+      "flip_x": false
+    },
+    {
+      "s": 215.0,
+      "side": -1,
+      "offset_x": 27.0,
+      "height_m": 6.2,
+      "type": "harbor_yacht",
+      "flip_x": true
+    },
+    {
+      "s": 255.0,
+      "side": -1,
+      "offset_x": 35.0,
+      "height_m": 8.2,
+      "type": "harbor_ship",
+      "flip_x": true
+    },
+    {
+      "s": 330.0,
+      "side": -1,
+      "offset_x": 16.0,
+      "height_m": 8.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 455.0,
+      "side": -1,
+      "offset_x": 16.0,
+      "height_m": 8.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 515.0,
+      "side": -1,
+      "offset_x": 33.0,
+      "height_m": 8.2,
+      "type": "harbor_ship",
+      "flip_x": false
+    },
+    {
+      "s": 555.0,
+      "side": -1,
+      "offset_x": 27.0,
+      "height_m": 6.2,
+      "type": "harbor_yacht",
+      "flip_x": false
+    },
+    {
+      "s": 595.0,
+      "side": -1,
+      "offset_x": 30.0,
+      "height_m": 6.4,
+      "type": "harbor_yacht",
+      "flip_x": true
+    },
+    {
+      "s": 605.0,
+      "side": -1,
+      "offset_x": 47.0,
+      "height_m": 25.0,
+      "type": "harbor_bridge",
+      "flip_x": false
+    },
+    {
+      "s": 505.0,
+      "side": 1,
+      "offset_x": 15.0,
+      "height_m": 5.2,
+      "type": "pier2_container_cafe",
+      "flip_x": false
+    },
+    {
+      "s": 565.0,
+      "side": 1,
+      "offset_x": 15.5,
+      "height_m": 4.0,
+      "type": "pier2_market",
+      "flip_x": false
+    },
+    {
+      "s": 745.0,
+      "side": -1,
+      "offset_x": 16.0,
+      "height_m": 8.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 835.0,
+      "side": -1,
+      "offset_x": 16.0,
+      "height_m": 8.4,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 895.0,
+      "side": -1,
+      "offset_x": 14.5,
+      "height_m": 5.2,
+      "type": "pier2_container_cafe",
+      "flip_x": true
+    },
+    {
+      "s": 960.0,
+      "side": 1,
+      "offset_x": 12.0,
+      "height_m": 6.4,
+      "type": "pier2_robot",
+      "flip_x": false
+    },
+    {
+      "s": 1065.0,
+      "side": 1,
+      "offset_x": 15.5,
+      "height_m": 4.0,
+      "type": "pier2_market",
+      "flip_x": false
+    },
+    {
+      "s": 1110.0,
+      "side": -1,
+      "offset_x": 16.0,
+      "height_m": 8.4,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 1165.0,
+      "side": 1,
+      "offset_x": 15.5,
+      "height_m": 5.2,
+      "type": "pier2_container_cafe",
+      "flip_x": false
+    },
+    {
+      "s": 1205.0,
+      "side": -1,
+      "offset_x": 16.0,
+      "height_m": 8.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 1555.0,
+      "side": -1,
+      "offset_x": 16.5,
+      "height_m": 4.2,
+      "type": "pier2_market",
+      "flip_x": false
+    },
+    {
+      "s": 1755.0,
+      "side": -1,
+      "offset_x": 14.5,
+      "height_m": 5.1,
+      "type": "hamasen_ct259",
+      "flip_x": false
+    },
+    {
+      "s": 1825.0,
+      "side": -1,
+      "offset_x": 22.0,
+      "height_m": 7.6,
+      "type": "takao_station",
+      "flip_x": false
+    },
+    {
+      "s": 440.0,
+      "side": 1,
+      "offset_x": 14.31,
+      "height_m": 3.2,
+      "type": "pier2_open_market",
+      "flip_x": false
+    },
+    {
+      "s": 490.0,
+      "side": -1,
+      "offset_x": 13.5,
+      "height_m": 3.2,
+      "type": "pier2_open_market",
+      "flip_x": true
+    },
+    {
+      "s": 545.0,
+      "side": -1,
+      "offset_x": 13.5,
+      "height_m": 3.2,
+      "type": "pier2_open_market",
+      "flip_x": false
+    },
+    {
+      "s": 600.0,
+      "side": 1,
+      "offset_x": 14.31,
+      "height_m": 3.2,
+      "type": "pier2_open_market",
+      "flip_x": true
+    },
+    {
+      "s": 790.0,
+      "side": 1,
+      "offset_x": 14.31,
+      "height_m": 3.2,
+      "type": "pier2_open_market",
+      "flip_x": false
+    },
+    {
+      "s": 860.0,
+      "side": 1,
+      "offset_x": 14.31,
+      "height_m": 3.2,
+      "type": "pier2_open_market",
+      "flip_x": true
+    },
+    {
+      "s": 925.0,
+      "side": -1,
+      "offset_x": 13.5,
+      "height_m": 3.2,
+      "type": "pier2_open_market",
+      "flip_x": false
+    },
+    {
+      "s": 1095.0,
+      "side": 1,
+      "offset_x": 14.31,
+      "height_m": 3.2,
+      "type": "pier2_open_market",
+      "flip_x": true
+    },
+    {
+      "s": 1145.0,
+      "side": -1,
+      "offset_x": 13.5,
+      "height_m": 3.2,
+      "type": "pier2_open_market",
+      "flip_x": false
+    },
+    {
+      "s": 1225.0,
+      "side": 1,
+      "offset_x": 14.31,
+      "height_m": 3.2,
+      "type": "pier2_open_market",
+      "flip_x": true
+    },
+    {
+      "s": 1605.0,
+      "side": -1,
+      "offset_x": 13.5,
+      "height_m": 3.2,
+      "type": "pier2_open_market",
+      "flip_x": false
+    },
+    {
+      "s": 412.0,
+      "side": 1,
+      "offset_x": 8.93,
+      "height_m": 6.2,
+      "type": "taiwan_traffic_signal",
+      "flip_x": true
+    },
+    {
+      "s": 408.0,
+      "side": -1,
+      "offset_x": 7.73,
+      "height_m": 6.2,
+      "type": "taiwan_traffic_signal",
+      "flip_x": false
+    },
+    {
+      "s": 410.0,
+      "side": 1,
+      "offset_x": 11.2,
+      "height_m": 1.85,
+      "type": "waiting_scooters_car",
+      "flip_x": false
+    },
+    {
+      "s": 408.5,
+      "side": -1,
+      "offset_x": 11.2,
+      "height_m": 1.85,
+      "type": "waiting_scooters_car",
+      "flip_x": true
+    },
+    {
+      "s": 622.0,
+      "side": 1,
+      "offset_x": 8.93,
+      "height_m": 6.2,
+      "type": "taiwan_traffic_signal",
+      "flip_x": true
+    },
+    {
+      "s": 618.0,
+      "side": -1,
+      "offset_x": 7.73,
+      "height_m": 6.2,
+      "type": "taiwan_traffic_signal",
+      "flip_x": false
+    },
+    {
+      "s": 620.0,
+      "side": 1,
+      "offset_x": 11.2,
+      "height_m": 1.85,
+      "type": "waiting_scooters_car",
+      "flip_x": false
+    },
+    {
+      "s": 618.5,
+      "side": -1,
+      "offset_x": 11.2,
+      "height_m": 1.85,
+      "type": "waiting_scooters_car",
+      "flip_x": true
+    },
+    {
+      "s": 1022.0,
+      "side": 1,
+      "offset_x": 8.93,
+      "height_m": 6.2,
+      "type": "taiwan_traffic_signal",
+      "flip_x": true
+    },
+    {
+      "s": 1018.0,
+      "side": -1,
+      "offset_x": 7.73,
+      "height_m": 6.2,
+      "type": "taiwan_traffic_signal",
+      "flip_x": false
+    },
+    {
+      "s": 1020.0,
+      "side": 1,
+      "offset_x": 11.2,
+      "height_m": 1.85,
+      "type": "waiting_scooters_car",
+      "flip_x": false
+    },
+    {
+      "s": 1018.5,
+      "side": -1,
+      "offset_x": 11.2,
+      "height_m": 1.85,
+      "type": "waiting_scooters_car",
+      "flip_x": true
+    },
+    {
+      "s": 1257.0,
+      "side": 1,
+      "offset_x": 8.93,
+      "height_m": 6.2,
+      "type": "taiwan_traffic_signal",
+      "flip_x": true
+    },
+    {
+      "s": 1253.0,
+      "side": -1,
+      "offset_x": 7.73,
+      "height_m": 6.2,
+      "type": "taiwan_traffic_signal",
+      "flip_x": false
+    },
+    {
+      "s": 1255.0,
+      "side": 1,
+      "offset_x": 11.2,
+      "height_m": 1.85,
+      "type": "waiting_scooters_car",
+      "flip_x": false
+    },
+    {
+      "s": 1253.5,
+      "side": -1,
+      "offset_x": 11.2,
+      "height_m": 1.85,
+      "type": "waiting_scooters_car",
+      "flip_x": true
+    },
+    {
+      "s": 1682.0,
+      "side": 1,
+      "offset_x": 8.93,
+      "height_m": 6.2,
+      "type": "taiwan_traffic_signal",
+      "flip_x": true
+    },
+    {
+      "s": 1678.0,
+      "side": -1,
+      "offset_x": 7.73,
+      "height_m": 6.2,
+      "type": "taiwan_traffic_signal",
+      "flip_x": false
+    },
+    {
+      "s": 1680.0,
+      "side": 1,
+      "offset_x": 11.2,
+      "height_m": 1.85,
+      "type": "waiting_scooters_car",
+      "flip_x": false
+    },
+    {
+      "s": 1678.5,
+      "side": -1,
+      "offset_x": 11.2,
+      "height_m": 1.85,
+      "type": "waiting_scooters_car",
+      "flip_x": true
+    },
+    {
+      "s": 65.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 89.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 113.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 137.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 161.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 185.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 209.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 233.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 257.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 281.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 305.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 329.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 353.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 377.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 401.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 425.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 449.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 473.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 497.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 521.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 545.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 569.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 593.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 617.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 641.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 665.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 689.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 713.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 737.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 761.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 785.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 809.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 833.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 857.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 881.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 905.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 929.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 953.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 977.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1001.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1025.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1049.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1073.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1097.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 1121.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1145.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1169.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1193.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1217.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1241.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 1265.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1289.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1313.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1337.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1361.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1385.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 1409.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1433.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1457.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1481.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1505.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1529.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 1553.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1577.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1601.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1625.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1649.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1673.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 1697.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1721.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1745.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1769.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1793.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1817.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": true
+    },
+    {
+      "s": 1841.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 1865.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1889.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1913.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 16.2,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1937.0,
+      "side": 1,
+      "offset_x": 25.5,
+      "height_m": 12.4,
+      "type": "yancheng_buildings",
+      "flip_x": false
+    },
+    {
+      "s": 80.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 108.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 136.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 164.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 192.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 220.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 248.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 276.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 304.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 332.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 360.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 388.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 416.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 444.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 472.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 500.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 528.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 556.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 584.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 612.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 640.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 668.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 696.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 724.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 752.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 780.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 808.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 836.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 864.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 892.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 920.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 948.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 976.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1004.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1032.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1060.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1088.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1116.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1144.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1172.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1200.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1228.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1256.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1284.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1312.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1340.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1368.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1396.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1424.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1452.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1480.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1508.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1536.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1564.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1592.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1620.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1648.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1676.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1704.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1732.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1760.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1788.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1816.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1844.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1872.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 1900.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 26.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1928.0,
+      "side": 1,
+      "offset_x": 38.5,
+      "height_m": 18.5,
+      "type": "kaohsiung_midrise",
+      "flip_x": false
+    },
+    {
+      "s": 95.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 131.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 167.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 203.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 239.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 275.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 311.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 347.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 383.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 419.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 455.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 491.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 527.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 563.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 599.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 635.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 671.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 707.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 743.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 779.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 815.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 851.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 887.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 923.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 959.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 995.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1031.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1067.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1103.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1139.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1175.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1211.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1247.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1283.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1319.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1355.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1391.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1427.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1463.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1499.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1535.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1571.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1607.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1643.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1679.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1715.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1751.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1787.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1823.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1859.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 36.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 1895.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 40.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": true
+    },
+    {
+      "s": 1931.0,
+      "side": 1,
+      "offset_x": 54.0,
+      "height_m": 32.0,
+      "type": "kaohsiung_highrise",
+      "flip_x": false
+    },
+    {
+      "s": 760.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 788.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 816.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 844.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 872.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 900.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 928.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 956.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 984.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 1012.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1040.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 1068.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1096.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 1124.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1152.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 1180.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1208.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 1236.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1264.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 1292.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1320.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 1348.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "yancheng_buildings",
+      "flip_x": true
+    },
+    {
+      "s": 1376.0,
+      "side": -1,
+      "offset_x": 27.5,
+      "height_m": 9.2,
+      "type": "warehouse",
+      "flip_x": false
+    },
+    {
+      "s": 1404.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1432.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1460.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1488.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1516.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1544.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1572.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1600.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1628.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1656.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1684.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1712.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1740.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1768.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1796.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1824.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1852.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1880.0,
+      "side": -1,
+      "offset_x": 28.0,
+      "height_m": 10.2,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 68.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 76.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 68.0,
+      "side": -1,
+      "offset_x": 15.6,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 84.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 100.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 108.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 100.0,
+      "side": -1,
+      "offset_x": 15.6,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 116.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 132.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 140.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 132.0,
+      "side": -1,
+      "offset_x": 15.6,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 148.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 164.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 172.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 164.0,
+      "side": -1,
+      "offset_x": 15.6,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 180.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 196.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 204.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 196.0,
+      "side": -1,
+      "offset_x": 15.6,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 212.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 228.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 236.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 228.0,
+      "side": -1,
+      "offset_x": 15.6,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 244.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 260.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 268.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 260.0,
+      "side": -1,
+      "offset_x": 15.6,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 276.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 282.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 292.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 300.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 298.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 308.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 314.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 324.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 332.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 330.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 340.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 346.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 356.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 364.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 362.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 372.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 378.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 388.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 396.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 394.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 436.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 442.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 452.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 460.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 458.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 468.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 474.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 484.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 492.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 490.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 500.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 506.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 516.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 524.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 522.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 532.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 548.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 556.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 564.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 580.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 588.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 596.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 644.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 652.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 724.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 730.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 740.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 748.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 746.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 756.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 762.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 772.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 780.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 778.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 788.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 794.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 804.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 812.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 810.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 820.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 826.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 836.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 844.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 842.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 852.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 858.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 868.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 876.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 874.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 884.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 890.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 900.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 908.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 906.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 916.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 922.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 932.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 940.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 938.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 948.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 954.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 964.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 972.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 970.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 980.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 986.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 996.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1004.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1002.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1044.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1050.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1060.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1068.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1066.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1076.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1082.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1092.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1100.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1098.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1108.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1114.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1124.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1132.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1130.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1140.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1146.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1156.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1164.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1162.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1172.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1178.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1188.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1196.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1194.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1204.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1210.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1220.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1228.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1226.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1236.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1242.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1268.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1274.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1284.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1292.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1290.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1364.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1370.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1380.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1388.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1386.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1396.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1402.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1412.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1420.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1418.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1428.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1434.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1444.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1452.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1450.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1460.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1466.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1476.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1484.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1482.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1492.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1498.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1508.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1516.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1514.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1524.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1530.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1540.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1548.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1546.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1556.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1562.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1572.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1580.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1578.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1588.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1594.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1604.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1612.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1610.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1620.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1626.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1636.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1644.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1642.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1652.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1658.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1700.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1708.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1706.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1716.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1722.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1732.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1740.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1738.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1748.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1754.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1764.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1772.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1770.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1780.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1786.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1796.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1804.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1802.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1812.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1818.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1828.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1836.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1834.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1844.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 9.0,
+      "type": "rain_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1850.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.2,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1860.0,
+      "side": 1,
+      "offset_x": 14.5,
+      "height_m": 8.4,
+      "type": "banyan_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1868.0,
+      "side": 1,
+      "offset_x": 19.5,
+      "height_m": 9.6,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 1866.0,
+      "side": -1,
+      "offset_x": 9.8,
+      "height_m": 7.0,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1876.0,
+      "side": 1,
+      "offset_x": 10.84,
+      "height_m": 7.2,
+      "type": "palm_tree",
+      "flip_x": true
+    },
+    {
+      "s": 1882.0,
+      "side": -1,
+      "offset_x": 13.8,
+      "height_m": 8.8,
+      "type": "rain_tree",
+      "flip_x": false
+    },
+    {
+      "s": 66.0,
+      "side": -1,
+      "offset_x": 15.4,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 64.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 78.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 83.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 94.0,
+      "side": -1,
+      "offset_x": 15.4,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 92.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 106.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 111.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 122.0,
+      "side": -1,
+      "offset_x": 15.4,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 120.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 134.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 139.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 150.0,
+      "side": -1,
+      "offset_x": 15.4,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 148.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 162.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 167.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 178.0,
+      "side": -1,
+      "offset_x": 15.4,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 176.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 190.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 195.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 206.0,
+      "side": -1,
+      "offset_x": 15.4,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 204.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 218.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 223.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 234.0,
+      "side": -1,
+      "offset_x": 15.4,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 232.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 246.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 251.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 256.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 262.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 260.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 270.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 274.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 279.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 284.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 290.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 288.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 298.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 302.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 307.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 312.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 318.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 316.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 326.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 330.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 335.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 340.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 346.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 344.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 354.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 358.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 363.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 368.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 374.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 372.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 382.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 386.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 391.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 396.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 402.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 400.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 424.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 430.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 428.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 438.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 442.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 447.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 452.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 458.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 456.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 466.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 470.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 475.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 480.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 486.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 484.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 494.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 498.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 503.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 508.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 514.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 512.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 522.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 526.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 531.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 536.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 542.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 540.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 550.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 554.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 559.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 564.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 570.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 568.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 578.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 582.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 587.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 592.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 598.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 596.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 606.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 610.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 615.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 634.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 638.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 643.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 648.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 654.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 652.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 718.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 722.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 727.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 732.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 738.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 736.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 746.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 750.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 755.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 760.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 766.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 764.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 774.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 778.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 783.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 788.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 794.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 792.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 802.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 806.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 811.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 816.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 822.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 820.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 830.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 834.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 839.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 844.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 850.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 848.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 858.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 862.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 867.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 872.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 878.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 876.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 886.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 890.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 895.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 900.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 906.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 904.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 914.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 918.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 923.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 928.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 934.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 932.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 942.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 946.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 951.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 956.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 962.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 960.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 970.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 974.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 979.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 984.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 990.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 988.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 998.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1002.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1007.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1040.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1046.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1044.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1054.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1058.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1063.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1068.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1074.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1072.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 1082.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1086.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1091.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1096.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1102.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1100.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1110.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1114.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 1119.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1124.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1130.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1128.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1138.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1142.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1147.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1152.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1158.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1156.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 1166.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1170.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1175.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1180.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1186.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1184.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1194.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1198.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 1203.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1208.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1214.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1212.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1222.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1226.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1231.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1236.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1242.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1240.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 1278.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1282.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 1287.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1362.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1366.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 1371.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1376.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1382.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1380.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1390.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1394.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1399.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1404.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1410.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1408.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 1418.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1422.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1427.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1432.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1438.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1436.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1446.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1450.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 1455.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1460.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1466.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1464.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1474.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1478.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1483.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1488.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1494.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1492.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 1502.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1506.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1511.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1516.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1522.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1520.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1530.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1534.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 1539.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1544.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1550.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1548.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1558.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1562.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1567.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1572.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1578.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1576.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 1586.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1590.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1595.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1600.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1606.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1604.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1614.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1618.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 1623.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1628.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1634.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1632.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1642.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1646.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1651.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1656.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1662.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1660.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 1698.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1702.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": true
+    },
+    {
+      "s": 1707.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1712.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1718.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1716.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1726.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1730.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1735.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1740.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1746.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1744.0,
+      "side": 1,
+      "offset_x": 10.6,
+      "height_m": 1.45,
+      "type": "parked_scooters",
+      "flip_x": false
+    },
+    {
+      "s": 1754.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1758.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1763.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1768.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1774.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1772.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1782.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1786.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1791.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1796.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1802.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1800.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1810.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1814.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1819.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1824.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1830.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1828.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1838.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1842.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1847.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1852.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1858.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1856.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1866.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    },
+    {
+      "s": 1870.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1875.0,
+      "side": 1,
+      "offset_x": 10.04,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": true
+    },
+    {
+      "s": 1880.0,
+      "side": -1,
+      "offset_x": 8.92,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": false
+    },
+    {
+      "s": 1886.0,
+      "side": -1,
+      "offset_x": 8.8,
+      "height_m": 3.35,
+      "type": "park_lamp_bench",
+      "flip_x": false
+    },
+    {
+      "s": 1884.0,
+      "side": 1,
+      "offset_x": 10.52,
+      "height_m": 1.32,
+      "type": "shrub_hedge",
+      "flip_x": true
+    }
+  ],
+  "people": [
+    {
+      "s": 75.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 91.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.1999999999999997
+    },
+    {
+      "s": 107.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 123.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 139.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 155.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.5999999999999996
+    },
+    {
+      "s": 171.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 187.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 203.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 219.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 2.8
+    },
+    {
+      "s": 235.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 251.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 267.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 283.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.1999999999999997
+    },
+    {
+      "s": 299.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 315.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 331.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 347.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.5999999999999996
+    },
+    {
+      "s": 363.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 379.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 395.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 427.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 443.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 459.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 475.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.1999999999999997
+    },
+    {
+      "s": 491.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 507.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 523.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 539.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.5999999999999996
+    },
+    {
+      "s": 555.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 571.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 587.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 603.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 2.8
+    },
+    {
+      "s": 635.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 651.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 715.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 731.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.5999999999999996
+    },
+    {
+      "s": 747.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 763.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 779.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 795.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 2.8
+    },
+    {
+      "s": 811.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 827.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 843.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 859.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.1999999999999997
+    },
+    {
+      "s": 875.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 891.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 907.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 923.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.5999999999999996
+    },
+    {
+      "s": 939.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 955.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 971.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 987.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 2.8
+    },
+    {
+      "s": 1003.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1035.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1051.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.1999999999999997
+    },
+    {
+      "s": 1067.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1083.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1099.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1115.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.5999999999999996
+    },
+    {
+      "s": 1131.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1147.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1163.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1179.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 2.8
+    },
+    {
+      "s": 1195.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1211.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1227.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1243.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.1999999999999997
+    },
+    {
+      "s": 1275.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1291.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1355.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1371.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 2.8
+    },
+    {
+      "s": 1387.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1403.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1419.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1435.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.1999999999999997
+    },
+    {
+      "s": 1451.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1467.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1483.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1499.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.5999999999999996
+    },
+    {
+      "s": 1515.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1531.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1547.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1563.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 2.8
+    },
+    {
+      "s": 1579.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1595.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1611.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1627.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.1999999999999997
+    },
+    {
+      "s": 1643.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1659.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1691.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.5999999999999996
+    },
+    {
+      "s": 1707.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1723.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1739.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1755.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 2.8
+    },
+    {
+      "s": 1771.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1787.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1803.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1819.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.1999999999999997
+    },
+    {
+      "s": 1835.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_photo",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1851.0,
+      "side": 1,
+      "offset_x": 6.4,
+      "type": "pedestrian_family",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1867.0,
+      "side": -1,
+      "offset_x": 5.8,
+      "type": "pedestrian_couple",
+      "speed_mps": 0.0
+    },
+    {
+      "s": 1883.0,
+      "side": 1,
+      "offset_x": 5.4,
+      "type": "cyclist",
+      "speed_mps": 3.5999999999999996
+    }
+  ]
+}

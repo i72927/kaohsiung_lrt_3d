@@ -1,0 +1,195 @@
+[gd_scene load_steps=19 format=3]
+
+[ext_resource type="Script" path="res://scripts/main_3d.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/lrt_world_builder.gd" id="2_wb"]
+[ext_resource type="Script" path="res://scripts/lrt_physics.gd" id="3_phys"]
+[ext_resource type="Script" path="res://scripts/lrt_sound_synth.gd" id="4_snd"]
+[ext_resource type="Script" path="res://scripts/lrt_hud_3d.gd" id="5_hud"]
+[ext_resource type="Texture2D" path="res://textures/sky_dusk_pano.jpg" id="6_sky"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_1"]
+panorama = ExtResource("6_sky")
+
+[sub_resource type="Sky" id="Sky_1"]
+sky_material = SubResource("PanoramaSkyMaterial_1")
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 2
+sky = SubResource("Sky_1")
+ambient_light_source = 3
+ambient_light_energy = 0.30
+tonemap_mode = 3
+tonemap_exposure = 0.86
+tonemap_white = 6.0
+ssao_enabled = true
+ssao_radius = 1.8
+ssao_intensity = 1.85
+glow_enabled = true
+glow_intensity = 0.38
+glow_bloom = 0.14
+glow_hdr_threshold = 1.15
+fog_enabled = true
+fog_light_color = Color(0.74, 0.58, 0.48, 1)
+fog_density = 0.00028
+fog_aerial_perspective = 0.82
+fog_sky_affect = 0.15
+adjustment_enabled = true
+adjustment_contrast = 1.08
+adjustment_saturation = 1.06
+
+[sub_resource type="BoxMesh" id="BoxMesh_body"]
+size = Vector3(2.65, 2.8, 14.0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_white"]
+albedo_color = Color(0.76, 0.79, 0.82, 1)
+roughness = 0.34
+metallic = 0.18
+
+[sub_resource type="BoxMesh" id="BoxMesh_stripe"]
+size = Vector3(2.70, 0.58, 14.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_green"]
+albedo_color = Color(0.10, 0.52, 0.24, 1)
+roughness = 0.30
+metallic = 0.18
+
+[sub_resource type="BoxMesh" id="BoxMesh_cab_pillar"]
+size = Vector3(0.10, 1.85, 0.14)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cab_dark"]
+albedo_color = Color(0.08, 0.09, 0.11, 1)
+roughness = 0.42
+metallic = 0.45
+
+[sub_resource type="BoxMesh" id="BoxMesh_dash"]
+size = Vector3(2.55, 0.30, 0.85)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wiper"]
+size = Vector3(0.76, 0.032, 0.025)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_rain"]
+emission_shape = 3
+emission_box_extents = Vector3(14, 1, 22)
+direction = Vector3(0, -1, 0.25)
+initial_velocity_min = 16.0
+initial_velocity_max = 22.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_drop"]
+size = Vector3(0.02, 0.55, 0.02)
+
+[node name="Main3D" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="WorldBuilder" type="Node3D" parent="."]
+script = ExtResource("2_wb")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="WorldBuilder"]
+environment = SubResource("Environment_1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="WorldBuilder"]
+transform = Transform3D(0.866, -0.35, 0.36, 0, 0.72, 0.69, -0.5, -0.60, 0.62, 0, 48, 0)
+light_color = Color(1.0, 0.86, 0.68, 1)
+light_energy = 1.18
+shadow_enabled = true
+directional_shadow_max_distance = 180.0
+
+[node name="Tram3D" type="Node3D" parent="WorldBuilder"]
+
+[node name="CabCamera" type="Camera3D" parent="WorldBuilder/Tram3D"]
+transform = Transform3D(1, 0, 0, 0, 0.996, 0.085, 0, -0.085, 0.996, 0, 2.22, -15.35)
+current = true
+fov = 58.0
+far = 1600.0
+
+[node name="ChaseCamera" type="Camera3D" parent="WorldBuilder/Tram3D"]
+transform = Transform3D(1, 0, 0, 0, 0.9763, 0.2164, 0, -0.2164, 0.9763, 0, 6.8, 22.0)
+fov = 60.0
+far = 1600.0
+
+[node name="SideCamera" type="Camera3D" parent="WorldBuilder/Tram3D"]
+transform = Transform3D(-0.883, -0.065, 0.465, 0, 0.990, 0.139, -0.469, 0.123, -0.874, 7.8, 3.2, -20.5)
+fov = 56.0
+far = 1600.0
+
+[node name="HeadlightL" type="SpotLight3D" parent="WorldBuilder/Tram3D"]
+transform = Transform3D(1, 0, 0, 0, 0.99, 0.14, 0, -0.14, 0.99, -0.9, 1.1, -16.6)
+visible = false
+light_color = Color(1.0, 0.96, 0.85, 1)
+light_energy = 8.0
+spot_range = 65.0
+spot_angle = 32.0
+
+[node name="HeadlightR" type="SpotLight3D" parent="WorldBuilder/Tram3D"]
+transform = Transform3D(1, 0, 0, 0, 0.99, 0.14, 0, -0.14, 0.99, 0.9, 1.1, -16.6)
+visible = false
+light_color = Color(1.0, 0.96, 0.85, 1)
+light_energy = 8.0
+spot_range = 65.0
+spot_angle = 32.0
+
+[node name="BodyVisual" type="Node3D" parent="WorldBuilder/Tram3D"]
+
+[node name="MainHull" type="MeshInstance3D" parent="WorldBuilder/Tram3D/BodyVisual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+mesh = SubResource("BoxMesh_body")
+surface_material_override/0 = SubResource("StandardMaterial3D_white")
+
+[node name="LiveryStripe" type="MeshInstance3D" parent="WorldBuilder/Tram3D/BodyVisual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.35, 0)
+mesh = SubResource("BoxMesh_stripe")
+surface_material_override/0 = SubResource("StandardMaterial3D_green")
+
+[node name="CabInterior" type="Node3D" parent="WorldBuilder/Tram3D"]
+
+[node name="LeftPillar" type="MeshInstance3D" parent="WorldBuilder/Tram3D/CabInterior"]
+transform = Transform3D(0.985, 0.16, 0, -0.16, 0.985, 0, 0, 0, 1, -1.12, 2.32, -16.15)
+mesh = SubResource("BoxMesh_cab_pillar")
+surface_material_override/0 = SubResource("StandardMaterial3D_cab_dark")
+
+[node name="RightPillar" type="MeshInstance3D" parent="WorldBuilder/Tram3D/CabInterior"]
+transform = Transform3D(0.985, -0.16, 0, 0.16, 0.985, 0, 0, 0, 1, 1.12, 2.32, -16.15)
+mesh = SubResource("BoxMesh_cab_pillar")
+surface_material_override/0 = SubResource("StandardMaterial3D_cab_dark")
+
+[node name="TopHeader" type="MeshInstance3D" parent="WorldBuilder/Tram3D/CabInterior"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.08, -16.10)
+mesh = SubResource("BoxMesh_dash")
+surface_material_override/0 = SubResource("StandardMaterial3D_cab_dark")
+
+[node name="DashTop" type="MeshInstance3D" parent="WorldBuilder/Tram3D/CabInterior"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.32, -15.95)
+mesh = SubResource("BoxMesh_dash")
+surface_material_override/0 = SubResource("StandardMaterial3D_cab_dark")
+
+[node name="WiperPivot" type="Node3D" parent="WorldBuilder/Tram3D/CabInterior"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58, 1.48, -16.25)
+
+[node name="WiperArm" type="MeshInstance3D" parent="WorldBuilder/Tram3D/CabInterior/WiperPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36, 0.01, 0)
+mesh = SubResource("BoxMesh_wiper")
+surface_material_override/0 = SubResource("StandardMaterial3D_cab_dark")
+
+[node name="RainParticles" type="GPUParticles3D" parent="WorldBuilder/Tram3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12, -18)
+emitting = false
+amount = 650
+lifetime = 1.1
+process_material = SubResource("ParticleProcessMaterial_rain")
+draw_pass_1 = SubResource("BoxMesh_drop")
+
+[node name="TrainPhysics" type="Node" parent="."]
+script = ExtResource("3_phys")
+
+[node name="SoundSynth" type="Node" parent="."]
+script = ExtResource("4_snd")
+
+[node name="HUDLayer" type="CanvasLayer" parent="."]
+
+[node name="LrtHud3D" type="Control" parent="HUDLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("5_hud")
