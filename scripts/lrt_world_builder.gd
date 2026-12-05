@@ -199,6 +199,23 @@ func _enhance_rain_particles() -> void:
 	bm.material = drop_mat
 	rain_particles.draw_pass_1 = bm
 
+
+func _apply_web_unshaded_recursive(n: Node) -> void:
+	if n is MeshInstance3D:
+		var mi: MeshInstance3D = n as MeshInstance3D
+		if mi.material_override is StandardMaterial3D:
+			(mi.material_override as StandardMaterial3D).shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+		if mi.mesh != null:
+			for s_idx in range(mi.mesh.get_surface_count()):
+				var mat: Material = mi.get_active_material(s_idx)
+				if mat is StandardMaterial3D:
+					var dup: StandardMaterial3D = (mat as StandardMaterial3D).duplicate() as StandardMaterial3D
+					dup.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+					dup.normal_enabled = false
+					mi.set_surface_override_material(s_idx, dup)
+	for ch in n.get_children():
+		_apply_web_unshaded_recursive(ch)
+
 func build_world(route) -> void:
 	if _built:
 		return
@@ -216,6 +233,9 @@ func build_world(route) -> void:
 	_build_crossings(root, route)
 	_build_landmarks(root, route)
 	_build_people(root, route)
+	if OS.has_feature("web"):
+		_apply_web_unshaded_recursive(root)
+		_apply_web_unshaded_recursive(tram_node)
 
 func apply_weather_and_livery(weather: String, train_type: String, headlight_on: bool) -> void:
 	var env: Environment = world_env.environment
@@ -427,6 +447,10 @@ func _make_pbr_mat(tex_al: Texture2D, tex_nm: Texture2D = null, tile_scale: Vect
 	m.uv1_scale = tile_scale
 	if not triplanar:
 		m.cull_mode = BaseMaterial3D.CULL_DISABLED
+	if OS.has_feature("web"):
+		m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+		m.uv1_triplanar = false
+		m.uv1_world_triplanar = false
 	return m
 
 func _make_mat(col: Color, rough: float = 0.72, metal: float = 0.0, emit: Color = Color.BLACK) -> StandardMaterial3D:
@@ -439,6 +463,8 @@ func _make_mat(col: Color, rough: float = 0.72, metal: float = 0.0, emit: Color 
 		m.emission = emit
 		m.emission_energy_multiplier = 0.55
 		_emissive_mats.append(m)
+	if OS.has_feature("web"):
+		m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	return m
 
 func _station_road_shift(route, s: float) -> float:
@@ -514,7 +540,8 @@ func _build_ribbon(parent: Node3D, route, x_left: float, x_right: float, y_top: 
 			st.set_uv(Vector2(0.2, v1)); st.add_vertex(d)
 			st.set_uv(Vector2(0.0, v1)); st.add_vertex(db)
 
-	st.generate_tangents()
+	if not OS.has_feature("web"):
+		st.generate_tangents()
 	var mi: MeshInstance3D = MeshInstance3D.new()
 	mi.mesh = st.commit()
 	mi.material_override = mat
