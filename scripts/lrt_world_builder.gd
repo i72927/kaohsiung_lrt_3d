@@ -619,8 +619,13 @@ func _add_leafy_tree(parent: Node3D, pos: Vector3, h: float, trunk_mat: Material
 var _glb_cache: Dictionary = {}
 
 const WEB_HEAVY_GLBS: Array = [
+	"demon_slayer_-_rengoku_kyoujurou.glb",
 	"taiwan_stall_noodle.glb",
-	"taiwan_stall_133.glb"
+	"taiwan_stall_133.glb",
+	"bentley_taxi.glb",
+	"eve_stellar_blade_2.glb",
+	"corner_grocer.glb",
+	"nezuko_kamado_demon_slayer__kimetsu_no_yaiba.glb"
 ]
 
 func _instantiate_glb(res_path: String) -> Node3D:
