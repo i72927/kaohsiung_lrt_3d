@@ -113,6 +113,23 @@ func _gui_input(event: InputEvent) -> void:
 		_update_lever_from_y(event.position.y)
 
 
+
+func _draw_fs_icon(cx: float, cy: float, sz: float, col: Color) -> void:
+	var h: float = sz * 0.5
+	var a: float = sz * 0.34
+	# Top-left
+	draw_line(Vector2(cx - h, cy - h), Vector2(cx - h + a, cy - h), col, 2.4)
+	draw_line(Vector2(cx - h, cy - h), Vector2(cx - h, cy - h + a), col, 2.4)
+	# Top-right
+	draw_line(Vector2(cx + h, cy - h), Vector2(cx + h - a, cy - h), col, 2.4)
+	draw_line(Vector2(cx + h, cy - h), Vector2(cx + h, cy - h + a), col, 2.4)
+	# Bottom-left
+	draw_line(Vector2(cx - h, cy + h), Vector2(cx - h + a, cy + h), col, 2.4)
+	draw_line(Vector2(cx - h, cy + h), Vector2(cx - h, cy + h - a), col, 2.4)
+	# Bottom-right
+	draw_line(Vector2(cx + h, cy + h), Vector2(cx + h - a, cy + h), col, 2.4)
+	draw_line(Vector2(cx + h, cy + h), Vector2(cx + h, cy + h - a), col, 2.4)
+
 func _toggle_fullscreen() -> void:
 	if OS.has_feature("web"):
 		var res: Variant = JavaScriptBridge.eval("window.__klrtToggleFullscreen ? window.__klrtToggleFullscreen() : 'fallback'")
@@ -268,7 +285,8 @@ func _draw_title_menu(vp: Vector2, font: Font) -> void:
 	var fs_m: Rect2 = Rect2(card.position.x + card.size.x - 208, card.position.y + 14, 188, 60)
 	draw_rect(fs_m, Color(0.10, 0.22, 0.30, 0.88))
 	draw_rect(fs_m, Color(0.45, 0.88, 1.0), false, 2.5)
-	draw_string(font, Vector2(fs_m.position.x + 34, fs_m.position.y + 40), "⛶ 全螢幕", HORIZONTAL_ALIGNMENT_LEFT, 140, 24, Color.WHITE)
+	_draw_fs_icon(fs_m.position.x + 32, fs_m.position.y + 30, 20.0, Color.WHITE)
+	draw_string(font, Vector2(fs_m.position.x + 54, fs_m.position.y + 40), "全螢幕", HORIZONTAL_ALIGNMENT_LEFT, 120, 24, Color.WHITE)
 	_menu_rects["fullscreen"] = fs_m
 
 	draw_string(font, Vector2(card.position.x + 24, card.position.y + 128), "選擇 3D 天氣與時段", HORIZONTAL_ALIGNMENT_LEFT, 240, 18, Color(1.0, 0.86, 0.30))
@@ -316,7 +334,8 @@ func _draw_top_bar(vp: Vector2, font: Font) -> void:
 	_fs_btn_rect = Rect2(vp.x - 394, 8, 176, 66)
 	draw_rect(_fs_btn_rect, Color(0.02, 0.03, 0.04, 0.50))
 	draw_rect(_fs_btn_rect, Color(0.45, 0.88, 1.0, 0.90), false, 2.5)
-	draw_string(font, Vector2(_fs_btn_rect.position.x + 28, _fs_btn_rect.position.y + 43), "⛶ 全螢幕", HORIZONTAL_ALIGNMENT_LEFT, 136, 24, Color(0.90, 0.98, 1.0))
+	_draw_fs_icon(_fs_btn_rect.position.x + 30, _fs_btn_rect.position.y + 33, 20.0, Color(0.90, 0.98, 1.0))
+	draw_string(font, Vector2(_fs_btn_rect.position.x + 52, _fs_btn_rect.position.y + 43), "全螢幕", HORIZONTAL_ALIGNMENT_LEFT, 114, 24, Color(0.90, 0.98, 1.0))
 
 func _draw_center_left_hud(vp: Vector2, font: Font) -> void:
 	var up: Dictionary = physics.route.get_upcoming_speed_limit(physics.s_meters, 180.0)

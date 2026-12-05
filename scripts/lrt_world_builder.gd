@@ -415,7 +415,7 @@ func _make_pbr_mat(tex_al: Texture2D, tex_nm: Texture2D = null, tile_scale: Vect
 	var m: StandardMaterial3D = StandardMaterial3D.new()
 	if tex_al != null:
 		m.albedo_texture = tex_al
-	if tex_nm != null:
+	if tex_nm != null and not OS.has_feature("web"):
 		m.normal_enabled = true
 		m.normal_texture = tex_nm
 		m.normal_scale = 0.85
@@ -595,13 +595,55 @@ func _add_leafy_tree(parent: Node3D, pos: Vector3, h: float, trunk_mat: Material
 		mi.rotation.y = float(i) * (PI * 0.25)
 		tree.add_child(mi)
 
+var _glb_cache: Dictionary = {}
+
+const WEB_HEAVY_GLBS: Array = [
+	"demon_slayer_-_rengoku_kyoujurou.glb",
+	"taiwan_stall_noodle.glb",
+	"taiwan_stall_133.glb",
+	"bentley_taxi.glb",
+	"2b_nier_automata.glb",
+	"inosuke_hashibira.glb",
+	"zenitsu_-_kimetsu_no_yaiba__figure.glb",
+	"great_harbor_bridge.glb",
+	"eve_stellar_blade_2.glb",
+	"getter_1.glb",
+	"corner_grocer.glb",
+	"nezuko_kamado_demon_slayer__kimetsu_no_yaiba.glb",
+	"kmu_music_center.glb",
+	"taiwan_stall_amei.glb",
+	"taiwan_metal_chair.glb",
+	"kaohsiung_lrt_caf_urbos3.glb",
+	"youbike_station.glb"
+]
+
 func _instantiate_glb(res_path: String) -> Node3D:
+	if OS.has_feature("web"):
+		var fname: String = res_path.get_file()
+		if fname in WEB_HEAVY_GLBS:
+			if fname == "kaohsiung_lrt_caf_urbos3.glb":
+				res_path = "res://models/kaohsiung_lrt_tram.glb"
+			elif fname.begins_with("taiwan_stall_"):
+				res_path = "res://models/pier2_market_stall.glb"
+			elif fname == "taiwan_metal_chair.glb":
+				res_path = "res://models/taiwan_plastic_chair.glb"
+			else:
+				return null
+	if _glb_cache.has(res_path):
+		var cached: Resource = _glb_cache[res_path] as Resource
+		if cached is PackedScene:
+			var c_inst: Node = (cached as PackedScene).instantiate()
+			if c_inst is Node3D:
+				return c_inst as Node3D
 	if ResourceLoader.exists(res_path):
 		var packed: Resource = load(res_path)
 		if packed is PackedScene:
+			_glb_cache[res_path] = packed
 			var inst: Node = (packed as PackedScene).instantiate()
 			if inst is Node3D:
 				return inst as Node3D
+	if OS.has_feature("web"):
+		return null
 	var doc: GLTFDocument = GLTFDocument.new()
 	var state: GLTFState = GLTFState.new()
 	var abs_path: String = ProjectSettings.globalize_path(res_path)
