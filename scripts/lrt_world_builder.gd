@@ -943,9 +943,47 @@ func _build_crossings(parent: Node3D, route) -> void:
 		for sc_i in range(3):
 			var sc_glb: Node3D = _wrap_fitted_glb("res://models/11_taiwan_scooter.glb", 1.15, true)
 			if sc_glb != null:
+				_attach_scooter_rider(sc_glb, sc_i)
 				sc_glb.position = pos + right_v * (7.2 + float(sc_i) * 1.1) + Vector3(0.0, 0.0, 2.4 - float(sc_i) * 1.2)
 				sc_glb.rotation.y = -yaw - PI * 0.5
 				parent.add_child(sc_glb)
+
+func _attach_scooter_rider(sc_node: Node3D, idx: int) -> void:
+	var jacket_cols: Array = [
+		Color(0.92, 0.36, 0.14),
+		Color(0.16, 0.62, 0.86),
+		Color(0.88, 0.22, 0.26),
+		Color(0.22, 0.72, 0.42),
+		Color(0.94, 0.76, 0.18)
+	]
+	var helmet_cols: Array = [
+		Color(0.96, 0.97, 0.98),
+		Color(0.92, 0.20, 0.20),
+		Color(0.98, 0.82, 0.14),
+		Color(0.18, 0.56, 0.92)
+	]
+	var j_mat: StandardMaterial3D = _make_mat(jacket_cols[idx % jacket_cols.size()] as Color, 0.72)
+	var h_mat: StandardMaterial3D = _make_mat(helmet_cols[idx % helmet_cols.size()] as Color, 0.28, 0.15)
+	var p_mat: StandardMaterial3D = _make_mat(Color(0.16, 0.19, 0.24), 0.85)
+	var v_mat: StandardMaterial3D = _make_mat(Color(0.06, 0.08, 0.10), 0.15, 0.50)
+	# 騎士上半身（坐於椅墊 z=-0.18，挺立清楚可見）
+	_add_box(sc_node, Vector3(0.0, 1.08, -0.18), Vector3(0.42, 0.56, 0.26), j_mat)
+	# 雙臂向前伸握把手
+	_add_box(sc_node, Vector3(-0.24, 1.05, 0.08), Vector3(0.11, 0.12, 0.50), j_mat)
+	_add_box(sc_node, Vector3(0.24, 1.05, 0.08), Vector3(0.11, 0.12, 0.50), j_mat)
+	# 雙腿跨坐於踏板
+	_add_box(sc_node, Vector3(-0.18, 0.64, 0.04), Vector3(0.14, 0.46, 0.34), p_mat)
+	_add_box(sc_node, Vector3(0.18, 0.64, 0.04), Vector3(0.14, 0.46, 0.34), p_mat)
+	# 安全帽與黑色鏡片
+	var hlm: MeshInstance3D = MeshInstance3D.new()
+	var hsm: SphereMesh = SphereMesh.new()
+	hsm.radius = 0.175
+	hsm.height = 0.35
+	hlm.mesh = hsm
+	hlm.material_override = h_mat
+	hlm.position = Vector3(0.0, 1.52, -0.14)
+	sc_node.add_child(hlm)
+	_add_box(sc_node, Vector3(0.0, 1.51, 0.02), Vector3(0.25, 0.11, 0.08), v_mat)
 
 func _build_landmarks(parent: Node3D, route) -> void:
 	var brick_mat: StandardMaterial3D = _make_pbr_mat(_tex_brick_al, _tex_brick_nm, Vector3(0.14, 0.14, 0.14), 0.86, 0.04, true)
@@ -1108,14 +1146,7 @@ func _build_landmarks(parent: Node3D, route) -> void:
 
 		var sc_road: Node3D = _wrap_fitted_glb("res://models/11_taiwan_scooter.glb", 1.15, true, 1.9)
 		if sc_road != null:
-			# 為馬路上行駛的機車加上安全帽騎士
-			_add_box(sc_road, Vector3(0.0, 0.92, 0.10), Vector3(0.36, 0.48, 0.24), rider_jacket)
-			_add_cyl(sc_road, Vector3(0.0, 0.56, 0.02), 0.14, 0.42, rider_pants)
-			var hlm: MeshInstance3D = MeshInstance3D.new()
-			var hsm: SphereMesh = SphereMesh.new()
-			hsm.radius = 0.15; hsm.height = 0.30
-			hlm.mesh = hsm; hlm.material_override = rider_helmet; hlm.position = Vector3(0.0, 1.32, 0.06)
-			sc_road.add_child(hlm)
+			_attach_scooter_rider(sc_road, vh_i)
 			parent.add_child(sc_road)
 			_moving_vehicles.append({"node": sc_road, "s": vh_s + 75.0, "x_off": -9.2, "speed": -(8.5 + float(vh_i % 2) * 1.6)})
 
