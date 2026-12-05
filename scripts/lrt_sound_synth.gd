@@ -78,11 +78,14 @@ var _chime_phase: float = 0.0
 var _chime_freq: float = 0.0
 var _tts_zh_voice: String = ""
 
+var _web_audio_unlocked: bool = false
+
 func _ready() -> void:
-	var lim: AudioEffectLimiter = AudioEffectLimiter.new()
-	lim.ceiling_db = -1.2
-	lim.threshold_db = -3.0
-	AudioServer.add_bus_effect(0, lim)
+	if not OS.has_feature("web"):
+		var lim: AudioEffectLimiter = AudioEffectLimiter.new()
+		lim.ceiling_db = -1.2
+		lim.threshold_db = -3.0
+		AudioServer.add_bus_effect(0, lim)
 	if not OS.has_feature("web"):
 		_motor_player = _make_player(-8.8)
 		_bgm_player = _make_player(-4.5)
@@ -142,7 +145,8 @@ func _ready() -> void:
 		_real_bgm_player.volume_db = -2.5
 		add_child(_real_bgm_player)
 		_has_real_bgm = true
-		_real_bgm_player.play()
+		if not OS.has_feature("web"):
+			_real_bgm_player.play()
 
 	var s_clk: AudioStream = _load_audio_any("notch_click")
 	if s_clk != null:
@@ -188,6 +192,16 @@ func _init_tts() -> void:
 		voices = DisplayServer.tts_get_voices_for_language("zh")
 	if not voices.is_empty():
 		_tts_zh_voice = voices[0]
+
+func unlock_web_audio() -> void:
+	if not OS.has_feature("web"):
+		return
+	JavaScriptBridge.eval("window.__klrtUnlockAudio && window.__klrtUnlockAudio()")
+	if not _web_audio_unlocked:
+		_web_audio_unlocked = true
+		if _has_real_bgm and _real_bgm_player != null and bgm_enabled and not muted:
+			_real_bgm_player.stop()
+			_real_bgm_player.play()
 
 func set_bgm_mode(mode: String) -> void:
 	bgm_mode = mode
@@ -329,7 +343,7 @@ func _process(delta: float) -> void:
 			_real_vvvf_player.stop()
 
 	if _has_real_bgm and _real_bgm_player != null:
-		if bgm_enabled and not muted:
+		if bgm_enabled and not muted and (not OS.has_feature("web") or _web_audio_unlocked):
 			var target_bgm_db: float = -8.5 if _bgm_duck_timer > 0.0 else (-2.0 if bgm_mode == "drive" else -4.5)
 			_real_bgm_player.volume_db = lerpf(_real_bgm_player.volume_db, target_bgm_db, clampf(delta * 5.0, 0.0, 1.0))
 			if not _real_bgm_player.playing:

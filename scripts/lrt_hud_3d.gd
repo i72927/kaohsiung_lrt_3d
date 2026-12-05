@@ -70,6 +70,8 @@ func _gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
 		var pos: Vector2 = event.position
 		if event.pressed:
+			if sound != null:
+				sound.unlock_web_audio()
 			if not physics.active_session:
 				_handle_menu_click(pos)
 				return
