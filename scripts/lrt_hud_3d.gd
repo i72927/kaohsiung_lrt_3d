@@ -25,6 +25,7 @@ var _ctx_btn_rect: Rect2
 var _cam_btn_rect: Rect2
 var _bgm_btn_rect: Rect2
 var _menu_btn_rect: Rect2
+var _fs_btn_rect: Rect2
 var _step_rects: Array[Rect2] = []
 var _menu_rects: Dictionary = {}
 
@@ -35,6 +36,7 @@ var _raindrops: Array = []
 var _rain_spawn_acc: float = 0.0
 
 const NOTCH_LABELS: Array = ["P4", "P3", "P2", "P1", "N", "B1", "B2", "B3", "B4", "EB"]
+const ZH_FONT: Font = preload("res://assets/fonts/zh_font.otf")
 
 func bind(p, s, w) -> void:
 	physics = p
@@ -82,6 +84,9 @@ func _gui_input(event: InputEvent) -> void:
 				sound.bgm_enabled = not sound.bgm_enabled
 			elif _menu_btn_rect.has_point(pos):
 				emit_signal("menu_requested")
+			elif _fs_btn_rect.has_point(pos):
+				_toggle_fullscreen()
+				sound.play_notch_click()
 			elif _lever_rect.grow(18.0).has_point(pos):
 				_dragging_lever = true
 				_update_lever_from_y(pos.y)
@@ -107,6 +112,19 @@ func _gui_input(event: InputEvent) -> void:
 	elif event is InputEventMouseMotion and _dragging_lever:
 		_update_lever_from_y(event.position.y)
 
+
+func _toggle_fullscreen() -> void:
+	if OS.has_feature("web"):
+		var res: Variant = JavaScriptBridge.eval("window.__klrtToggleFullscreen ? window.__klrtToggleFullscreen() : 'fallback'")
+		if str(res) == "ios_hint":
+			_on_feedback("iOS 請點瀏覽器「分享」→「加入主畫面」即可真全螢幕遊玩", Color(0.45, 0.88, 1.0))
+	else:
+		var cur_mode: int = DisplayServer.window_get_mode()
+		if cur_mode == DisplayServer.WINDOW_MODE_FULLSCREEN:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+		else:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
+
 func _handle_menu_click(pos: Vector2) -> void:
 	for k in _menu_rects.keys():
 		var r: Rect2 = _menu_rects[k] as Rect2
@@ -117,6 +135,8 @@ func _handle_menu_click(pos: Vector2) -> void:
 				selected_train = key_str.substr(6)
 			elif key_str.begins_with("weather_"):
 				selected_weather = key_str.substr(8)
+			elif key_str == "fullscreen":
+				_toggle_fullscreen()
 			elif key_str == "start":
 				emit_signal("session_started", selected_train, selected_weather)
 			return
@@ -130,7 +150,7 @@ func _update_lever_from_y(mouse_y: float) -> void:
 
 func _draw() -> void:
 	var vp: Vector2 = size
-	var font: Font = ThemeDB.fallback_font
+	var font: Font = ZH_FONT if ZH_FONT != null else get_theme_default_font()
 
 	if not physics.active_session:
 		_draw_title_menu(vp, font)
@@ -245,6 +265,11 @@ func _draw_title_menu(vp: Vector2, font: Font) -> void:
 
 	draw_string(font, Vector2(card.position.x + 24, card.position.y + 42), "高雄輕軌 3D 電車GO｜山手線寫實 PBR 質感版", HORIZONTAL_ALIGNMENT_LEFT, 600, 26, Color(0.55, 0.95, 0.28))
 	draw_string(font, Vector2(card.position.x + 24, card.position.y + 68), "C11 真愛碼頭 -> C14 哈瑪星｜寫實 PBR 街景・全景天空・全觸控駕駛室", HORIZONTAL_ALIGNMENT_LEFT, 680, 15, Color(0.76, 0.84, 0.88))
+	var fs_m: Rect2 = Rect2(card.position.x + card.size.x - 146, card.position.y + 18, 122, 38)
+	draw_rect(fs_m, Color(0.10, 0.22, 0.30, 0.85))
+	draw_rect(fs_m, Color(0.45, 0.88, 1.0), false, 2.0)
+	draw_string(font, Vector2(fs_m.position.x + 18, fs_m.position.y + 25), "⛶ 全螢幕", HORIZONTAL_ALIGNMENT_LEFT, 96, 15, Color.WHITE)
+	_menu_rects["fullscreen"] = fs_m
 
 	draw_string(font, Vector2(card.position.x + 24, card.position.y + 128), "選擇 3D 天氣與時段", HORIZONTAL_ALIGNMENT_LEFT, 240, 18, Color(1.0, 0.86, 0.30))
 	var weathers: Array = [["dusk", "港灣黃昏"], ["day", "晴朗白天"], ["night", "亞灣夜景"], ["rain", "港都陣雨"]]
@@ -287,6 +312,11 @@ func _draw_top_bar(vp: Vector2, font: Font) -> void:
 	draw_rect(rbox, Color(0.02, 0.03, 0.04, 0.50))
 	draw_rect(rbox, Color(0.45, 0.54, 0.58, 0.80), false, 1.5)
 	draw_string(font, Vector2(rbox.position.x + 14, rbox.position.y + 25), "總里程 %d / 2050 m" % int(physics.s_meters), HORIZONTAL_ALIGNMENT_LEFT, 170, 15, Color(0.88, 0.94, 0.98))
+
+	_fs_btn_rect = Rect2(vp.x - 314, 12, 96, 38)
+	draw_rect(_fs_btn_rect, Color(0.02, 0.03, 0.04, 0.50))
+	draw_rect(_fs_btn_rect, Color(0.45, 0.88, 1.0, 0.85), false, 1.8)
+	draw_string(font, Vector2(_fs_btn_rect.position.x + 14, _fs_btn_rect.position.y + 25), "⛶ 全螢幕", HORIZONTAL_ALIGNMENT_LEFT, 76, 15, Color(0.86, 0.96, 1.0))
 
 func _draw_center_left_hud(vp: Vector2, font: Font) -> void:
 	var up: Dictionary = physics.route.get_upcoming_speed_limit(physics.s_meters, 180.0)

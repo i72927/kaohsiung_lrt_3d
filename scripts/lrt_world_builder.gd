@@ -67,6 +67,7 @@ func _ready() -> void:
 	_sky_night = load("res://textures/sky_night_pano.jpg") as Texture2D
 	_build_detailed_wiper()
 	_enhance_rain_particles()
+	_configure_web_renderer()
 
 func _process(delta: float) -> void:
 	if _route_ref != null and _oncoming_trams.size() > 0:
@@ -107,6 +108,24 @@ func _process(delta: float) -> void:
 		else:
 			wiper_pivot.rotation.z = lerpf(wiper_pivot.rotation.z, 0.08, clampf(delta * 8.0, 0.0, 1.0))
 
+
+
+func _configure_web_renderer() -> void:
+	if not OS.has_feature("web"):
+		return
+	if get_viewport() != null:
+		get_viewport().msaa_3d = Viewport.MSAA_DISABLED
+	if sun_light != null:
+		sun_light.shadow_enabled = false
+	if world_env != null and world_env.environment != null:
+		var env: Environment = world_env.environment
+		env.ssao_enabled = false
+		env.glow_enabled = false
+		env.adjustment_enabled = false
+		env.tonemap_mode = Environment.TONE_MAPPER_LINEAR
+		env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+		env.ambient_light_color = Color(0.72, 0.75, 0.80)
+		env.ambient_light_energy = 0.68
 
 func toggle_wiper() -> void:
 	_wiper_active = not _wiper_active

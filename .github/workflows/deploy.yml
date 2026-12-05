@@ -21,6 +21,9 @@ jobs:
         run: |
           mkdir -p "$HOME/.local/share/godot"
           ln -sfn /root/.local/share/godot/export_templates "$HOME/.local/share/godot/export_templates"
+      - name: Import Assets (GLB, Textures, Fonts, Audio)
+        run: |
+          godot --headless --import || true
       - name: Export Web HTML5
         run: |
           mkdir -p build/web

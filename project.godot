@@ -6,9 +6,9 @@ config_version=5
 [application]
 
 config/name="高雄輕軌 3D 電車GO｜山手線寫實質感版"
-config/description="比照 PS4《電車でGO!! 奔走吧山手線》寫實光影、ACES 色調映射與 PBR 材質打造的高雄輕軌 3D 駕駛模擬（C11 真愛碼頭至 C14 哈瑪星）"
+config/description="比照 PS4《電車でGO!! 奔走吧山手線》寫實光影與 PBR 材質打造的高雄輕軌 3D 駕駛模擬（C11 真愛碼頭至 C14 哈瑪星）"
 run/main_scene="res://scenes/main_3d.tscn"
-config/features=PackedStringArray("4.3", "Forward Plus")
+config/features=PackedStringArray("4.3", "GL Compatibility")
 
 [display]
 
@@ -17,9 +17,17 @@ window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="keep"
 
+[gui]
+
+theme/custom_font="res://assets/fonts/zh_font.otf"
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
 [rendering]
 
-renderer/rendering_method="forward_plus"
+renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true
-anti_aliasing/quality/msaa_3d=2
+anti_aliasing/quality/msaa_3d=0
