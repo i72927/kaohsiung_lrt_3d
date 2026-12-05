@@ -233,6 +233,8 @@ func build_world(route) -> void:
 	_build_crossings(root, route)
 	_build_landmarks(root, route)
 	_build_people(root, route)
+	if OS.has_feature("web"):
+		print("WEB_DIAG built_children=", root.get_child_count(), " cam=", get_viewport().get_camera_3d(), " tram_pos=", tram_node.global_position, " cab_pos=", cab_cam.global_position, " draw_objs=", RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_OBJECTS_IN_FRAME))
 
 func apply_weather_and_livery(weather: String, train_type: String, headlight_on: bool) -> void:
 	var env: Environment = world_env.environment
