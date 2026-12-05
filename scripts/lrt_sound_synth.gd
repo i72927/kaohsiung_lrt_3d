@@ -85,7 +85,8 @@ func _ready() -> void:
 	_motor_playback = _motor_player.get_stream_playback() as AudioStreamGeneratorPlayback
 	_bgm_playback = _bgm_player.get_stream_playback() as AudioStreamGeneratorPlayback
 	_sfx_playback = _sfx_player.get_stream_playback() as AudioStreamGeneratorPlayback
-	_init_tts()
+	if not OS.has_feature("web"):
+		_init_tts()
 
 	_ann_player = AudioStreamPlayer.new()
 	_ann_player.volume_db = -5.0
@@ -171,6 +172,7 @@ func _make_player(vol_db: float) -> AudioStreamPlayer:
 	gen.buffer_length = 0.14
 	p.stream = gen
 	p.volume_db = vol_db
+	p.playback_type = AudioServer.PLAYBACK_TYPE_STREAM
 	add_child(p)
 	p.play()
 	return p

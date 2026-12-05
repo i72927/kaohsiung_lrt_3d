@@ -233,9 +233,6 @@ func build_world(route) -> void:
 	_build_crossings(root, route)
 	_build_landmarks(root, route)
 	_build_people(root, route)
-	if OS.has_feature("web"):
-		_apply_web_unshaded_recursive(root)
-		_apply_web_unshaded_recursive(tram_node)
 
 func apply_weather_and_livery(weather: String, train_type: String, headlight_on: bool) -> void:
 	var env: Environment = world_env.environment
@@ -448,7 +445,6 @@ func _make_pbr_mat(tex_al: Texture2D, tex_nm: Texture2D = null, tile_scale: Vect
 	if not triplanar:
 		m.cull_mode = BaseMaterial3D.CULL_DISABLED
 	if OS.has_feature("web"):
-		m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 		m.uv1_triplanar = false
 		m.uv1_world_triplanar = false
 	return m
@@ -464,7 +460,6 @@ func _make_mat(col: Color, rough: float = 0.72, metal: float = 0.0, emit: Color 
 		m.emission_energy_multiplier = 0.55
 		_emissive_mats.append(m)
 	if OS.has_feature("web"):
-		m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	return m
 
 func _station_road_shift(route, s: float) -> float:
