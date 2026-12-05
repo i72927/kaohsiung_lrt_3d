@@ -1,32 +1,25 @@
 ; Engine configuration file.
-; It's best edited using the editor UI and not directly,
-; since the parameters that go here are not all obvious.
-;
-; Format:
-;   [section] ; section goes between []
-;   param=value ; assign values to parameters
+; Kaohsiung LRT 3D - PS4 Densha de GO!! Yamanote Line Tier (Godot 4.3+)
 
 config_version=5
-
-[animation]
-
-compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
 config/name="高雄輕軌 3D 電車GO｜山手線寫實質感版"
 config/description="比照 PS4《電車でGO!! 奔走吧山手線》寫實光影、ACES 色調映射與 PBR 材質打造的高雄輕軌 3D 駕駛模擬（C11 真愛碼頭至 C14 哈瑪星）"
 run/main_scene="res://scenes/main_3d.tscn"
-config/features=PackedStringArray("4.7", "Forward Plus")
+config/features=PackedStringArray("4.3", "Forward Plus")
 
 [display]
 
 window/size/viewport_width=1280
 window/size/viewport_height=720
 window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
 
 [rendering]
 
+renderer/rendering_method="forward_plus"
 renderer/rendering_method.mobile="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true
 anti_aliasing/quality/msaa_3d=2
