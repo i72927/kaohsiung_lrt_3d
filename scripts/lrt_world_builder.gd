@@ -115,17 +115,40 @@ func _configure_web_renderer() -> void:
 		return
 	if get_viewport() != null:
 		get_viewport().msaa_3d = Viewport.MSAA_DISABLED
+	if rain_particles != null:
+		if rain_particles != null: rain_particles.emitting = false
+		rain_particles.visible = false
+		rain_particles.queue_free()
+		rain_particles = null
+	if cab_cam != null:
+		cab_cam.near = 0.25
+		cab_cam.far = 900.0
+	if chase_cam != null:
+		chase_cam.near = 0.25
+		chase_cam.far = 900.0
 	if sun_light != null:
 		sun_light.shadow_enabled = false
+		sun_light.light_energy = 1.35
 	if world_env != null and world_env.environment != null:
 		var env: Environment = world_env.environment
+		var psky: ProceduralSkyMaterial = ProceduralSkyMaterial.new()
+		psky.sky_top_color = Color(0.24, 0.42, 0.68)
+		psky.sky_horizon_color = Color(0.86, 0.64, 0.46)
+		psky.ground_bottom_color = Color(0.18, 0.22, 0.26)
+		psky.ground_horizon_color = Color(0.62, 0.56, 0.50)
+		var sky_res: Sky = Sky.new()
+		sky_res.sky_material = psky
+		env.background_mode = Environment.BG_SKY
+		env.sky = sky_res
 		env.ssao_enabled = false
 		env.glow_enabled = false
+		env.fog_enabled = false
 		env.adjustment_enabled = false
 		env.tonemap_mode = Environment.TONE_MAPPER_LINEAR
+		env.tonemap_exposure = 1.0
 		env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
-		env.ambient_light_color = Color(0.72, 0.75, 0.80)
-		env.ambient_light_energy = 0.68
+		env.ambient_light_color = Color(0.76, 0.78, 0.82)
+		env.ambient_light_energy = 0.85
 
 func toggle_wiper() -> void:
 	_wiper_active = not _wiper_active
@@ -209,7 +232,7 @@ func apply_weather_and_livery(weather: String, train_type: String, headlight_on:
 		sun_light.light_color = Color(1.0, 0.96, 0.90)
 		sun_light.light_energy = 1.25
 		sun_light.rotation_degrees = Vector3(-44, 34, 0)
-		rain_particles.emitting = false
+		if rain_particles != null: rain_particles.emitting = false
 		_wiper_active = false
 		night_emit = 0.10
 		if _water_mat != null:
@@ -224,7 +247,7 @@ func apply_weather_and_livery(weather: String, train_type: String, headlight_on:
 		sun_light.light_color = Color(0.42, 0.58, 0.88)
 		sun_light.light_energy = 0.38
 		sun_light.rotation_degrees = Vector3(-35, -35, 0)
-		rain_particles.emitting = false
+		if rain_particles != null: rain_particles.emitting = false
 		_wiper_active = false
 		night_emit = 2.2
 		if _water_mat != null:
@@ -239,7 +262,7 @@ func apply_weather_and_livery(weather: String, train_type: String, headlight_on:
 		sun_light.light_color = Color(0.72, 0.78, 0.84)
 		sun_light.light_energy = 0.72
 		sun_light.rotation_degrees = Vector3(-42, 20, 0)
-		rain_particles.emitting = true
+		if rain_particles != null: rain_particles.emitting = true
 		_wiper_active = true
 		night_emit = 0.85
 		if _water_mat != null:
@@ -254,11 +277,34 @@ func apply_weather_and_livery(weather: String, train_type: String, headlight_on:
 		sun_light.light_color = Color(1.0, 0.84, 0.64)
 		sun_light.light_energy = 1.18
 		sun_light.rotation_degrees = Vector3(-22, 42, 0)
-		rain_particles.emitting = false
+		if rain_particles != null: rain_particles.emitting = false
 		_wiper_active = false
 		night_emit = 0.55
 		if _water_mat != null:
 			_water_mat.set_shader_parameter("sky_tint", Color(0.72, 0.48, 0.30, 1.0))
+
+	if OS.has_feature("web"):
+		env.fog_enabled = false
+		env.ssao_enabled = false
+		env.glow_enabled = false
+		env.tonemap_mode = Environment.TONE_MAPPER_LINEAR
+		env.tonemap_exposure = 1.0
+		env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+		env.ambient_light_energy = 0.55 if weather == "night" else 0.85
+		if env.sky != null and env.sky.sky_material is ProceduralSkyMaterial:
+			var ps: ProceduralSkyMaterial = env.sky.sky_material as ProceduralSkyMaterial
+			if weather == "day":
+				ps.sky_top_color = Color(0.22, 0.54, 0.88)
+				ps.sky_horizon_color = Color(0.76, 0.86, 0.94)
+			elif weather == "night":
+				ps.sky_top_color = Color(0.04, 0.07, 0.16)
+				ps.sky_horizon_color = Color(0.10, 0.16, 0.28)
+			elif weather == "rain":
+				ps.sky_top_color = Color(0.32, 0.38, 0.44)
+				ps.sky_horizon_color = Color(0.56, 0.62, 0.68)
+			else:
+				ps.sky_top_color = Color(0.26, 0.42, 0.66)
+				ps.sky_horizon_color = Color(0.88, 0.62, 0.42)
 
 	for m in _emissive_mats:
 		m.emission_energy_multiplier = night_emit
@@ -664,9 +710,13 @@ func _build_harbor_water(parent: Node3D) -> void:
 	pm.subdivide_width = 28
 	pm.subdivide_depth = 28
 	plane.mesh = pm
-	_water_mat = ShaderMaterial.new()
-	_water_mat.shader = load("res://shaders/harbor_water.gdshader") as Shader
-	plane.material_override = _water_mat
+	if OS.has_feature("web"):
+		var w_std: StandardMaterial3D = _make_mat(Color(0.08, 0.24, 0.38), 0.22, 0.20)
+		plane.material_override = w_std
+	else:
+		_water_mat = ShaderMaterial.new()
+		_water_mat.shader = load("res://shaders/harbor_water.gdshader") as Shader
+		plane.material_override = _water_mat
 	plane.position = Vector3(-818.0, -0.78, -320.0)
 	parent.add_child(plane)
 

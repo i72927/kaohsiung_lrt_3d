@@ -79,16 +79,16 @@ var _chime_freq: float = 0.0
 var _tts_zh_voice: String = ""
 
 func _ready() -> void:
-	_motor_player = _make_player(-3.0)
-	_bgm_player = _make_player(-8.5)
-	_sfx_player = _make_player(-1.5)
+	_motor_player = _make_player(-10.0)
+	_bgm_player = _make_player(-2.5)
+	_sfx_player = _make_player(-8.5)
 	_motor_playback = _motor_player.get_stream_playback() as AudioStreamGeneratorPlayback
 	_bgm_playback = _bgm_player.get_stream_playback() as AudioStreamGeneratorPlayback
 	_sfx_playback = _sfx_player.get_stream_playback() as AudioStreamGeneratorPlayback
 	_init_tts()
 
 	_ann_player = AudioStreamPlayer.new()
-	_ann_player.volume_db = 2.0
+	_ann_player.volume_db = -5.0
 	add_child(_ann_player)
 	for code_k in ["C11", "C12", "C13", "C14"]:
 		var res_p: String = "res://audio/ann_%s.ogg" % code_k.to_lower()
@@ -123,6 +123,7 @@ func _ready() -> void:
 	if s_bell != null:
 		_real_bell_player = AudioStreamPlayer.new()
 		_real_bell_player.stream = s_bell
+		_real_bell_player.volume_db = -6.5
 		add_child(_real_bell_player)
 		_has_real_bell = true
 
@@ -132,7 +133,7 @@ func _ready() -> void:
 			(s_bgm as AudioStreamOggVorbis).loop = true
 		_real_bgm_player = AudioStreamPlayer.new()
 		_real_bgm_player.stream = s_bgm
-		_real_bgm_player.volume_db = -7.0
+		_real_bgm_player.volume_db = 1.0
 		add_child(_real_bgm_player)
 		_has_real_bgm = true
 		_real_bgm_player.play()
@@ -141,7 +142,7 @@ func _ready() -> void:
 	if s_clk != null:
 		_real_click_player = AudioStreamPlayer.new()
 		_real_click_player.stream = s_clk
-		_real_click_player.volume_db = 1.0
+		_real_click_player.volume_db = -6.5
 		add_child(_real_click_player)
 		_has_real_click = true
 
@@ -299,7 +300,7 @@ func _process(delta: float) -> void:
 	if _has_real_rail and _real_rail_player != null:
 		if _speed_kmh > 2.0 and not muted:
 			_real_rail_player.pitch_scale = clampf(_speed_kmh / 28.0, 0.55, 1.55)
-			_real_rail_player.volume_db = lerpf(-16.0, 1.0, clampf(_speed_kmh / 35.0, 0.0, 1.0))
+			_real_rail_player.volume_db = lerpf(-22.0, -7.5, clampf(_speed_kmh / 35.0, 0.0, 1.0))
 			if not _real_rail_player.playing:
 				_real_rail_player.play()
 		elif _real_rail_player.playing:
@@ -310,7 +311,7 @@ func _process(delta: float) -> void:
 		var spd_norm: float = clampf(_speed_kmh / 38.0, 0.0, 1.0)
 		var notch_boost: float = clampf(float(absi(_notch)) / 4.0, 0.25, 1.0)
 		# 用音量「由小到大」平滑表現加速感（-24 dB 起步緩緩推升至 +1.5 dB）
-		var target_db: float = lerpf(-24.0, 1.5, clampf(spd_norm * 0.75 + notch_boost * 0.25, 0.0, 1.0)) if active_drive else -36.0
+		var target_db: float = lerpf(-28.0, -7.0, clampf(spd_norm * 0.75 + notch_boost * 0.25, 0.0, 1.0)) if active_drive else -38.0
 		_vvvf_vol_db = lerpf(_vvvf_vol_db, target_db, clampf(delta * (3.2 if active_drive else 4.5), 0.0, 1.0))
 		_real_vvvf_player.volume_db = _vvvf_vol_db
 		_real_vvvf_player.pitch_scale = clampf(0.92 + spd_norm * 0.24, 0.92, 1.18)
@@ -322,7 +323,7 @@ func _process(delta: float) -> void:
 
 	if _has_real_bgm and _real_bgm_player != null:
 		if bgm_enabled and not muted:
-			var target_bgm_db: float = -17.0 if _bgm_duck_timer > 0.0 else (-6.5 if bgm_mode == "drive" else -9.0)
+			var target_bgm_db: float = -5.5 if _bgm_duck_timer > 0.0 else (1.5 if bgm_mode == "drive" else -1.0)
 			_real_bgm_player.volume_db = lerpf(_real_bgm_player.volume_db, target_bgm_db, clampf(delta * 5.0, 0.0, 1.0))
 			if not _real_bgm_player.playing:
 				_real_bgm_player.play()
