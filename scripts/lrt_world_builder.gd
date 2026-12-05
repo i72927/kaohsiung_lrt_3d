@@ -459,7 +459,6 @@ func _make_mat(col: Color, rough: float = 0.72, metal: float = 0.0, emit: Color 
 		m.emission = emit
 		m.emission_energy_multiplier = 0.55
 		_emissive_mats.append(m)
-	if OS.has_feature("web"):
 	return m
 
 func _station_road_shift(route, s: float) -> float:
