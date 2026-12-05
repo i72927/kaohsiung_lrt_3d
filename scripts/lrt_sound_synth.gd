@@ -79,17 +79,22 @@ var _chime_freq: float = 0.0
 var _tts_zh_voice: String = ""
 
 func _ready() -> void:
-	_motor_player = _make_player(-8.8)
-	_bgm_player = _make_player(-4.5)
-	_sfx_player = _make_player(-7.3)
-	_motor_playback = _motor_player.get_stream_playback() as AudioStreamGeneratorPlayback
-	_bgm_playback = _bgm_player.get_stream_playback() as AudioStreamGeneratorPlayback
-	_sfx_playback = _sfx_player.get_stream_playback() as AudioStreamGeneratorPlayback
+	var lim: AudioEffectLimiter = AudioEffectLimiter.new()
+	lim.ceiling_db = -1.2
+	lim.threshold_db = -3.0
+	AudioServer.add_bus_effect(0, lim)
+	if not OS.has_feature("web"):
+		_motor_player = _make_player(-8.8)
+		_bgm_player = _make_player(-4.5)
+		_sfx_player = _make_player(-7.3)
+		_motor_playback = _motor_player.get_stream_playback() as AudioStreamGeneratorPlayback
+		_bgm_playback = _bgm_player.get_stream_playback() as AudioStreamGeneratorPlayback
+		_sfx_playback = _sfx_player.get_stream_playback() as AudioStreamGeneratorPlayback
 	if not OS.has_feature("web"):
 		_init_tts()
 
 	_ann_player = AudioStreamPlayer.new()
-	_ann_player.volume_db = -5.0
+	_ann_player.volume_db = -5.5
 	add_child(_ann_player)
 	for code_k in ["C11", "C12", "C13", "C14"]:
 		var res_p: String = "res://audio/ann_%s.ogg" % code_k.to_lower()
@@ -124,7 +129,7 @@ func _ready() -> void:
 	if s_bell != null:
 		_real_bell_player = AudioStreamPlayer.new()
 		_real_bell_player.stream = s_bell
-		_real_bell_player.volume_db = -5.3
+		_real_bell_player.volume_db = -6.0
 		add_child(_real_bell_player)
 		_has_real_bell = true
 
@@ -134,7 +139,7 @@ func _ready() -> void:
 			(s_bgm as AudioStreamOggVorbis).loop = true
 		_real_bgm_player = AudioStreamPlayer.new()
 		_real_bgm_player.stream = s_bgm
-		_real_bgm_player.volume_db = -1.0
+		_real_bgm_player.volume_db = -2.5
 		add_child(_real_bgm_player)
 		_has_real_bgm = true
 		_real_bgm_player.play()
@@ -143,7 +148,7 @@ func _ready() -> void:
 	if s_clk != null:
 		_real_click_player = AudioStreamPlayer.new()
 		_real_click_player.stream = s_clk
-		_real_click_player.volume_db = -5.3
+		_real_click_player.volume_db = -6.0
 		add_child(_real_click_player)
 		_has_real_click = true
 
@@ -325,7 +330,7 @@ func _process(delta: float) -> void:
 
 	if _has_real_bgm and _real_bgm_player != null:
 		if bgm_enabled and not muted:
-			var target_bgm_db: float = -7.5 if _bgm_duck_timer > 0.0 else (-0.5 if bgm_mode == "drive" else -3.0)
+			var target_bgm_db: float = -8.5 if _bgm_duck_timer > 0.0 else (-2.0 if bgm_mode == "drive" else -4.5)
 			_real_bgm_player.volume_db = lerpf(_real_bgm_player.volume_db, target_bgm_db, clampf(delta * 5.0, 0.0, 1.0))
 			if not _real_bgm_player.playing:
 				_real_bgm_player.play()
@@ -333,9 +338,10 @@ func _process(delta: float) -> void:
 			_real_bgm_player.stop()
 	if not _has_real_bgm:
 		_step_bgm_sequencer(delta)
-	_fill_motor_and_rail_buffer()
-	_fill_bgm_buffer()
-	_fill_sfx_buffer()
+	if not OS.has_feature("web"):
+		_fill_motor_and_rail_buffer()
+		_fill_bgm_buffer()
+		_fill_sfx_buffer()
 
 func _midi_to_hz(m: int) -> float:
 	return 440.0 * pow(2.0, float(m - 69) / 12.0)
