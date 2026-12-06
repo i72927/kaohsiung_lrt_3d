@@ -33,13 +33,23 @@ jobs:
       image: barichello/godot-ci:4.3
     steps:
       - uses: actions/checkout@v4
-      - name: Link Export Templates & Debug Keystore
+      - name: Configure Export Templates, Java SDK & Debug Keystore
         run: |
-          mkdir -p "$HOME/.local/share/godot" "$HOME/.android"
+          mkdir -p "$HOME/.local/share/godot" "$HOME/.config/godot"
           ln -sfn /root/.local/share/godot/export_templates "$HOME/.local/share/godot/export_templates"
-          if [ ! -f "$HOME/.android/debug.keystore" ]; then
-            keytool -genkey -v -keystore "$HOME/.android/debug.keystore" -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
-          fi
+          keytool -genkey -v -keystore "$PWD/debug.keystore" -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+          JAVA_DIR="$(dirname "$(dirname "$(readlink -f "$(which java)")")")"
+          ANDROID_DIR="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/lib/android-sdk}}"
+          cat << EOF > "$HOME/.config/godot/editor_settings-4.3.tres"
+          [gd_resource type="EditorSettings" format=3]
+
+          [resource]
+          export/android/java_sdk_path = "$JAVA_DIR"
+          export/android/android_sdk_path = "$ANDROID_DIR"
+          export/android/debug_keystore = "$PWD/debug.keystore"
+          export/android/debug_keystore_user = "androiddebugkey"
+          export/android/debug_keystore_pass = "android"
+          EOF
       - name: Import Assets
         run: |
           godot --headless --import || true
