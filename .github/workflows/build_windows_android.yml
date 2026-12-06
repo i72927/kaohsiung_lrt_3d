@@ -1,0 +1,54 @@
+name: Build Windows Portable (.exe) & Android (.apk)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-windows-portable:
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Link Export Templates
+        run: |
+          mkdir -p "$HOME/.local/share/godot"
+          ln -sfn /root/.local/share/godot/export_templates "$HOME/.local/share/godot/export_templates"
+      - name: Import Assets
+        run: |
+          godot --headless --import || true
+          godot --headless --import || true
+      - name: Export Windows Single-File Portable (.exe)
+        run: |
+          mkdir -p build/windows
+          godot --headless --verbose --export-release "Windows Desktop" build/windows/kaohsiung_lrt_3d.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Kaohsiung-LRT-3D-Windows-Portable
+          path: build/windows/
+
+  build-android-apk:
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Link Export Templates & Debug Keystore
+        run: |
+          mkdir -p "$HOME/.local/share/godot" "$HOME/.android"
+          ln -sfn /root/.local/share/godot/export_templates "$HOME/.local/share/godot/export_templates"
+          if [ ! -f "$HOME/.android/debug.keystore" ]; then
+            keytool -genkey -v -keystore "$HOME/.android/debug.keystore" -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+          fi
+      - name: Import Assets
+        run: |
+          godot --headless --import || true
+          godot --headless --import || true
+      - name: Export Android APK (arm64-v8a)
+        run: |
+          mkdir -p build/android
+          godot --headless --verbose --export-debug "Android" build/android/kaohsiung_lrt_3d.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Kaohsiung-LRT-3D-Android-APK
+          path: build/android/kaohsiung_lrt_3d.apk
